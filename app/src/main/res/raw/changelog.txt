@@ -1,0 +1,21 @@
+Car Parts 1.0.0
+codename: Warrior of the Last Fall
+Built: 2026-12-06 11:36:01
+
+Initial Release
+
+FEATURES
+- Browse the car parts catalogue.
+- View product details, prices, and images.
+- Add products to your wishlist.
+- Admin login and dashboard.
+- Manage products and categories.
+- Track inventory and stock movements.
+
+APP SETTINGS
+- Customize scrollbar position and thickness.
+- Configure scrollbar auto-hide behavior.
+- Check for app updates directly from Settings.
+- and more...
+
+Thank you for using Car Parts!
